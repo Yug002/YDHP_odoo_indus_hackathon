@@ -1,0 +1,17 @@
+{
+    "name": "coreinventory/backend",
+    "description": "CoreInventory API Backend",
+    "type": "project",
+    "require": {
+        "firebase/php-jwt": "^6.8"
+    },
+    "autoload": {
+        "classmap": [
+            "config/",
+            "utils/",
+            "models/",
+            "controllers/",
+            "middleware/"
+        ]
+    }
+}
